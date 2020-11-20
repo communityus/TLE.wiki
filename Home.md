@@ -26,3 +26,6 @@ move nginx stuff where it already is
 /etc/nginx/sites-enabled/default
 cp -r * /var/www/html/
 ```
+
+`game.js` also menu, library, feeds (smd)
+- https://github.com/communityus/var/search?q=lacunaexpanse
