@@ -2,6 +2,12 @@ Welcome to the TLE wiki!
 
 SteamOS:
 ```
+git clone git@github.com:communityus/CommunityUs.git data
+cd data
+git submodule update --init --recursive
+git submodule foreach --recursive git checkout main
+```
+```
 sudo apt install libxml2 memcached expat libexpat-dev libncursesw5-dev openssl libssl-dev mysql-server
 mysql-workbench
 libmysqlclient-dev?
