@@ -23,5 +23,6 @@ Moose errors -> just keep rebuilding until all are resolved then builds fine.
 ```
 move nginx stuff where it already is
 ```
+/etc/nginx/sites-enabled/default
 cp -r * /var/www/html/
 ```
