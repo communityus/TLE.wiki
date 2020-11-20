@@ -1,7 +1,15 @@
 Welcome to the TLE wiki!
 
+SteamOS:
 ```
-
+sudo apt install libxml2 memcached expat libexpat-dev libncursesw5-dev openssl libssl-dev mysql-server
+mysql-workbench
+libmysqlclient-dev?
+nginx 
+```
+jessie backports
+```
+sudo apt -t jessie-backports install sendmail java8-sdk
 ```
 Moose errors -> just keep rebuilding until all are resolved then builds fine.
 ```
