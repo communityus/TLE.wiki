@@ -19,9 +19,9 @@ sudo apt -t jessie-backports install sendmail java8-sdk
 ```
 Moose errors -> just keep rebuilding until all are resolved then builds fine.
 ```
-move nginx stuff where it already is
-```
 
+```
+move nginx stuff where it already is
 ```
 cp -r * /var/www/html/
 ```
